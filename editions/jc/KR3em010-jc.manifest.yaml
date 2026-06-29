@@ -1,0 +1,2278 @@
+canonical_identifier: bkk:krp/KR3em010/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3em010/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 審視瑤函
+  identifiers:
+    krp: KR3em010
+  tags:
+    kr-categories: KR3em
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3em010.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 1, filename: KR3em010_001-jc.yaml, hash: 'sha256:492beb42b14a74c6bc4b9521f03f65d78e71e4b03297c284df189d5ab8aca383'}
+  - {seq: 2, filename: KR3em010_002-jc.yaml, hash: 'sha256:db240df3461139bc1827e84555cded4d2d67cf0de7e6bfd9fd3a3e7b8bab76b3'}
+  - {seq: 3, filename: KR3em010_003-jc.yaml, hash: 'sha256:d9776e3743c0c1bc69dddd64ec20b8494ae2cec8bbefe5e84e9fc49b98d41ec4'}
+  - {seq: 4, filename: KR3em010_004-jc.yaml, hash: 'sha256:ee581032d0f1deb73f7cfe53d5f58fe8ce7641e9b750a727ffddd3afd4d1de97'}
+  - {seq: 5, filename: KR3em010_005-jc.yaml, hash: 'sha256:f35a6f2ba2c4e7181c113f2f5e23b74a77d959990750ce478c64ab37f05f0bf0'}
+  - {seq: 6, filename: KR3em010_006-jc.yaml, hash: 'sha256:d24889cc248e1b6cfad23d6ebd18e681a56e6a66fd8967a38ce114d2ade1e8f4'}
+  - {seq: 7, filename: KR3em010_007-jc.yaml, hash: 'sha256:d145ef09bf76eb2361dfd1c74901189e8bc553e82ac7f463a06f4e93861d67f4'}
+  - {seq: 8, filename: KR3em010_008-jc.yaml, hash: 'sha256:b0bb7638e9a65b50d889551dec791dc39c96337ecd5e30f95daecedf9743dbbc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3em010_001-jc.markers.yaml, hash: 'sha256:27be773b5b097693b3e1ba7995cbee6703f38dadac8d33f25137c628df5ff172'}
+  - {seq: 2, role: markers, filename: assets/KR3em010_002-jc.markers.yaml, hash: 'sha256:9996840e8bddb1d3d31bfa40420e63050e6803332b4ba208746bb140a4dc2a47'}
+  - {seq: 3, role: markers, filename: assets/KR3em010_003-jc.markers.yaml, hash: 'sha256:8e94a2cde27babb28d4bd314b456e9324c4ddf6fdb84dfa6fb67bde584a9ba8e'}
+  - {seq: 4, role: markers, filename: assets/KR3em010_004-jc.markers.yaml, hash: 'sha256:df065f6029715909ab91ebd255359e4fc05c0525e1e81804b8bf47b853627254'}
+  - {seq: 5, role: markers, filename: assets/KR3em010_005-jc.markers.yaml, hash: 'sha256:2c7fc8149ba45a2b01ecf0a8c222f3bbcf226f0997f2468507357580d4553991'}
+  - {seq: 6, role: markers, filename: assets/KR3em010_006-jc.markers.yaml, hash: 'sha256:6334647e784ae7a33cb5fd56ac35370d5a936064e74afbb1bdbf7d048cf724d5'}
+  - {seq: 7, role: markers, filename: assets/KR3em010_007-jc.markers.yaml, hash: 'sha256:7c125ed70a7753e94bc108e49a81afb05280be2d03722e285e00041f395063c7'}
+  - {seq: 8, role: markers, filename: assets/KR3em010_008-jc.markers.yaml, hash: 'sha256:6dac6bbc58d0c3e10a3d72a5e4794071c841f9a50493448b05e9258ab1125229'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3em010_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 1425
+  label: 凡例
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3.h1s1
+    span:
+    - body
+    - 0
+    - 5870
+  label: 卷首
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d2
+    span:
+    - body
+    - 2
+    - 2761
+  label: 前賢醫案
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d3
+    span:
+    - body
+    - 2761
+    - 2770
+  label: 五臟所司兼五行所屬
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d4
+    span:
+    - body
+    - 2770
+    - 3522
+  label: 動功六字延壽訣
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d5
+    span:
+    - body
+    - 3522
+    - 4420
+  label: 太極陰陽動靜致病例
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d6
+    span:
+    - body
+    - 4420
+    - 4554
+  label: 五輪定位之圖
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d7
+    span:
+    - body
+    - 4554
+    - 4560
+  label: 八廓定位之圖
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d8
+    span:
+    - body
+    - 4560
+    - 4620
+  label: 五輪歌括
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d9
+    span:
+    - body
+    - 4620
+    - 4708
+  label: 五臟主病
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d10
+    span:
+    - body
+    - 4708
+    - 4782
+  label: 八廓歌括
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d11
+    span:
+    - body
+    - 4782
+    - 5010
+  label: 八廓主病
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d12
+    span:
+    - body
+    - 5010
+    - 5432
+  label: 臟腑表裡三陰三陽輪廓貫通
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d13
+    span:
+    - body
+    - 5432
+    - 5541
+  label: 五運之圖
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d14
+    span:
+    - body
+    - 5541
+    - 5622
+  label: 六氣之圖
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em010_jc_NaN-d3d15
+    span:
+    - body
+    - 5622
+    - 5870
+  label: 逐年六氣總論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 11545
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d2
+    span:
+    - body
+    - 2
+    - 361
+  label: 五輪所屬論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d3
+    span:
+    - body
+    - 361
+    - 804
+  label: 八廓所屬論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d4
+    span:
+    - body
+    - 804
+    - 1161
+  label: 五輪不可忽論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d5
+    span:
+    - body
+    - 1161
+    - 1455
+  label: 勿以八廓為無用論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d6
+    span:
+    - body
+    - 1455
+    - 3266
+  label: 目為至寶論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d7
+    span:
+    - body
+    - 3266
+    - 3903
+  label: 開導之後宜補論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d8
+    span:
+    - body
+    - 3903
+    - 4292
+  label: 眼不醫必瞎辯論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d9
+    span:
+    - body
+    - 4292
+    - 4763
+  label: 點服之藥各有不同問答論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d10
+    span:
+    - body
+    - 4763
+    - 5549
+  label: 用片腦得效後宜少用勿用論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d11
+    span:
+    - body
+    - 5549
+    - 6308
+  label: 鉤割針烙宜戒慎論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d12
+    span:
+    - body
+    - 6308
+    - 7191
+  label: 棄邪歸正論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d13
+    span:
+    - body
+    - 7191
+    - 7523
+  label: 用藥寒熱論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d14
+    span:
+    - body
+    - 7523
+    - 7885
+  label: 用藥生熟各宜論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d15
+    span:
+    - body
+    - 7885
+    - 10042
+  label: 識病辨症詳明金玉賦
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em010_jc_001-d4d16
+    span:
+    - body
+    - 10042
+    - 11545
+  label: 內外二障論
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5.h1s1
+    span:
+    - body
+    - 0
+    - 20799
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d2
+    span:
+    - body
+    - 2
+    - 263
+  label: 目病有三因
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d3
+    span:
+    - body
+    - 263
+    - 1836
+  label: 診視
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d4
+    span:
+    - body
+    - 1836
+    - 2183
+  label: 目不專重診脈說
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d5
+    span:
+    - body
+    - 2183
+    - 2797
+  label: 目症相同所治用藥不同並戒慎問答
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d6
+    span:
+    - body
+    - 2797
+    - 3283
+  label: 君臣佐使逆從反正說
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d7
+    span:
+    - body
+    - 3283
+    - 4867
+  label: 淫熱反克之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d8
+    span:
+    - body
+    - 4867
+    - 5885
+  label: 風熱不制之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d9
+    span:
+    - body
+    - 5885
+    - 7656
+  label: 七情五賊勞役飢飽之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d10
+    span:
+    - body
+    - 7656
+    - 8411
+  label: 血為邪盛凝而不行之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d11
+    span:
+    - body
+    - 8411
+    - 9939
+  label: 氣為怒傷散而不聚之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d12
+    span:
+    - body
+    - 9939
+    - 10636
+  label: 血氣不分混而遂結之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d13
+    span:
+    - body
+    - 10636
+    - 11214
+  label: 熱積必潰之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d14
+    span:
+    - body
+    - 11214
+    - 11968
+  label: 陽衰不能抗陰之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d15
+    span:
+    - body
+    - 11968
+    - 13277
+  label: 陰弱不能配陽之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d16
+    span:
+    - body
+    - 13277
+    - 14708
+  label: 心火乘金水衰反制之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d17
+    span:
+    - body
+    - 14708
+    - 15462
+  label: 內急外弛之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d18
+    span:
+    - body
+    - 15462
+    - 16904
+  label: 奇經客邪之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d19
+    span:
+    - body
+    - 16904
+    - 17717
+  label: 為物所傷之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d20
+    span:
+    - body
+    - 17717
+    - 18244
+  label: 傷寒愈後之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d21
+    span:
+    - body
+    - 18244
+    - 18743
+  label: 強陽摶實陰之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d22
+    span:
+    - body
+    - 18743
+    - 19164
+  label: 亡血過多之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d23
+    span:
+    - body
+    - 19164
+    - 20056
+  label: 癍疹餘毒之病
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3em010_jc_002-d5d24
+    span:
+    - body
+    - 20056
+    - 20799
+  label: 深疳為害之病
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 15586
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6d2
+    span:
+    - body
+    - 2
+    - 15586
+  label: 運氣原證
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2d4
+    span:
+    - body
+    - 148
+    - 2514
+  label: 目痛
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d4d4
+    span:
+    - body
+    - 356
+    - 791
+  label: 天行赤熱症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d4d5
+    span:
+    - body
+    - 791
+    - 1116
+  label: 暴風客熱症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d4d6
+    span:
+    - body
+    - 1116
+    - 1653
+  label: 火脹大頭症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d4d7
+    span:
+    - body
+    - 1653
+    - 2248
+  label: 怕日羞明症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d4d8
+    span:
+    - body
+    - 2248
+    - 2514
+  label: 瞼硬睛疼症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2d5
+    span:
+    - body
+    - 2514
+    - 3432
+  label: 寒熱
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d5d4
+    span:
+    - body
+    - 2599
+    - 3067
+  label: 赤痛如邪症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d5d5
+    span:
+    - body
+    - 3067
+    - 3432
+  label: 痛如針刺症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2d6
+    span:
+    - body
+    - 3432
+    - 4721
+  label: 頭痛
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d6d4
+    span:
+    - body
+    - 3548
+    - 4114
+  label: 大小雷頭風症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d6d5
+    span:
+    - body
+    - 4114
+    - 4721
+  label: 左右偏頭風症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2d7
+    span:
+    - body
+    - 4721
+    - 5502
+  label: 眉骨痛
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d7d4
+    span:
+    - body
+    - 4837
+    - 5168
+  label: 陰邪風症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d7d5
+    span:
+    - body
+    - 5168
+    - 5502
+  label: 陽邪風症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2d8
+    span:
+    - body
+    - 5502
+    - 6940
+  label: 目赤
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d8d4
+    span:
+    - body
+    - 5546
+    - 5887
+  label: 瘀血灌睛症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d8d5
+    span:
+    - body
+    - 5887
+    - 6304
+  label: 血灌瞳神症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d8d6
+    span:
+    - body
+    - 6304
+    - 6469
+  label: 色似胭脂症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d8d7
+    span:
+    - body
+    - 6469
+    - 6940
+  label: 赤絲虯脈症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2d9
+    span:
+    - body
+    - 6940
+    - 7331
+  label: 白痛
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d9d4
+    span:
+    - body
+    - 7005
+    - 7142
+  label: 白澀症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d9d5
+    span:
+    - body
+    - 7142
+    - 7331
+  label: 白珠俱青症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2d10
+    span:
+    - body
+    - 7331
+    - 7820
+  label: 目癢
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d10d4
+    span:
+    - body
+    - 7374
+    - 7820
+  label: 癢如蟲行症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2d11
+    span:
+    - body
+    - 7820
+    - 9512
+  label: 腫脹
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d11d4
+    span:
+    - body
+    - 7864
+    - 8286
+  label: 腫脹如杯症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d11d5
+    span:
+    - body
+    - 8286
+    - 8535
+  label: 狀若魚胞症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d11d6
+    span:
+    - body
+    - 8535
+    - 8785
+  label: 鶻眼凝睛症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d11d7
+    span:
+    - body
+    - 8785
+    - 9084
+  label: 旋臚泛起症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d11d8
+    span:
+    - body
+    - 9084
+    - 9512
+  label: 珠突出眶症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2d12
+    span:
+    - body
+    - 9512
+    - 15586
+  label: 外障
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d4
+    span:
+    - body
+    - 9795
+    - 10162
+  label: 黃膜上衝症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d5
+    span:
+    - body
+    - 10162
+    - 10910
+  label: 赤膜下垂症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d6
+    span:
+    - body
+    - 10910
+    - 11498
+  label: 凝脂翳症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d7
+    span:
+    - body
+    - 11498
+    - 11904
+  label: 花翳白陷症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d8
+    span:
+    - body
+    - 11904
+    - 12164
+  label: 蟹睛症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d9
+    span:
+    - body
+    - 12164
+    - 12682
+  label: 冰瑕翳症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d10
+    span:
+    - body
+    - 12682
+    - 12880
+  label: 陰陽翳症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d11
+    span:
+    - body
+    - 12880
+    - 13091
+  label: 瑪瑙內傷症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d12
+    span:
+    - body
+    - 13091
+    - 13397
+  label: 聚星障症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d13
+    span:
+    - body
+    - 13397
+    - 14002
+  label: 垂簾障症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d14
+    span:
+    - body
+    - 14002
+    - 14302
+  label: 逆順障症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d15
+    span:
+    - body
+    - 14302
+    - 14589
+  label: 混睛障症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d16
+    span:
+    - body
+    - 14589
+    - 14951
+  label: 胬肉攀睛症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d17
+    span:
+    - body
+    - 14951
+    - 15337
+  label: 雞冠蜆肉症
+  type: section
+  level: 4
+- ref:
+    seq: 5
+    marker_id: KR3em010_jc_003-d6.d2.d12d18
+    span:
+    - body
+    - 15337
+    - 15586
+  label: 魚子石榴症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.h1s1
+    span:
+    - body
+    - 0
+    - 14495
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7d2
+    span:
+    - body
+    - 2
+    - 9944
+  label: 運氣原證
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2d4
+    span:
+    - body
+    - 86
+    - 1210
+  label: 目瘍
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d4d4
+    span:
+    - body
+    - 235
+    - 682
+  label: 實熱生瘡症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d4d5
+    span:
+    - body
+    - 682
+    - 991
+  label: 椒瘡症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d4d6
+    span:
+    - body
+    - 991
+    - 1210
+  label: 粟瘡症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2d5
+    span:
+    - body
+    - 1210
+    - 2787
+  label: 目疣
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d5d4
+    span:
+    - body
+    - 1347
+    - 1645
+  label: 睥生痰核症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d5d5
+    span:
+    - body
+    - 1645
+    - 1870
+  label: 木疳症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d5d6
+    span:
+    - body
+    - 1870
+    - 2070
+  label: 火疳症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d5d7
+    span:
+    - body
+    - 2070
+    - 2294
+  label: 土疳症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d5d8
+    span:
+    - body
+    - 2294
+    - 2468
+  label: 金疳症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d5d9
+    span:
+    - body
+    - 2468
+    - 2787
+  label: 水疳症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2d6
+    span:
+    - body
+    - 2787
+    - 3926
+  label: 漏睛
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d6d4
+    span:
+    - body
+    - 2893
+    - 3116
+  label: 大眥漏症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d6d5
+    span:
+    - body
+    - 3116
+    - 3310
+  label: 小眥漏症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d6d6
+    span:
+    - body
+    - 3310
+    - 3466
+  label: 陰漏症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d6d7
+    span:
+    - body
+    - 3466
+    - 3926
+  label: 陽漏症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2d7
+    span:
+    - body
+    - 3926
+    - 6082
+  label: 脾病
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d7d4
+    span:
+    - body
+    - 4000
+    - 4971
+  label: 倒睫拳毛症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d7d5
+    span:
+    - body
+    - 4971
+    - 5479
+  label: 皮急緊小症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d7d6
+    span:
+    - body
+    - 5479
+    - 5711
+  label: 睥翻黏瞼症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d7d7
+    span:
+    - body
+    - 5711
+    - 5888
+  label: 睥輪振跳症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d7d8
+    span:
+    - body
+    - 5888
+    - 6082
+  label: 睥虛如球症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2d8
+    span:
+    - body
+    - 6082
+    - 7697
+  label: 妊娠
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d8d4
+    span:
+    - body
+    - 6178
+    - 6934
+  label: 兼胎症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d8d5
+    span:
+    - body
+    - 6934
+    - 7697
+  label: 為產症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2d9
+    span:
+    - body
+    - 7697
+    - 9944
+  label: 痘疹
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d2.d9d4
+    span:
+    - body
+    - 7877
+    - 9944
+  label: 濁害清和症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7d3
+    span:
+    - body
+    - 9944
+    - 12433
+  label: 附治小兒癍疹疳傷並暴赤疼痛翳膜諸方
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d3d2
+    span:
+    - body
+    - 9961
+    - 10132
+  label: 癍疹
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d3d3
+    span:
+    - body
+    - 10132
+    - 11813
+  label: 疳傷
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d3.d3d6
+    span:
+    - body
+    - 10302
+    - 11813
+  label: 疳眼症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d3d4
+    span:
+    - body
+    - 11813
+    - 12433
+  label: 驚搐
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d3.d4d4
+    span:
+    - body
+    - 11865
+    - 12093
+  label: 轆轤轉關症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d3.d4d5
+    span:
+    - body
+    - 12093
+    - 12433
+  label: 雙目睛通症
+  type: section
+  level: 4
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7d4
+    span:
+    - body
+    - 12433
+    - 14495
+  label: 附小兒目閉不開睊目直視目仰視目睛瞤動目札諸症驗方
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d4d2
+    span:
+    - body
+    - 12457
+    - 12679
+  label: 目閉不開
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d4d3
+    span:
+    - body
+    - 12679
+    - 12931
+  label: 睊目直視
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d4d4
+    span:
+    - body
+    - 12931
+    - 13466
+  label: 目直視
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d4d5
+    span:
+    - body
+    - 13466
+    - 13730
+  label: 目仰視
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d4d6
+    span:
+    - body
+    - 13730
+    - 13800
+  label: 目晴瞤動
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d4d7
+    span:
+    - body
+    - 13800
+    - 14135
+  label: 目札
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3em010_jc_004-d7.d4d8
+    span:
+    - body
+    - 14135
+    - 14495
+  label: 割攀睛胬肉手法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.h1s1
+    span:
+    - body
+    - 0
+    - 21895
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8d2
+    span:
+    - body
+    - 2
+    - 21895
+  label: 運氣原證
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2d4
+    span:
+    - body
+    - 156
+    - 4708
+  label: 目昏
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d4d4
+    span:
+    - body
+    - 745
+    - 2260
+  label: 瞻視昏渺症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d4d5
+    span:
+    - body
+    - 2260
+    - 2445
+  label: 睛黃視渺症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d4d6
+    span:
+    - body
+    - 2445
+    - 2855
+  label: 乾澀昏花症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d4d7
+    span:
+    - body
+    - 2855
+    - 3365
+  label: 坐起生花症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d4d8
+    span:
+    - body
+    - 3365
+    - 4084
+  label: 雲霧移睛症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d4d9
+    span:
+    - body
+    - 4084
+    - 4708
+  label: 螢星滿目症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2d5
+    span:
+    - body
+    - 4708
+    - 7966
+  label: 妄見
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d5d4
+    span:
+    - body
+    - 5144
+    - 5458
+  label: 神光自現症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d5d5
+    span:
+    - body
+    - 5458
+    - 6084
+  label: 黑夜睛明症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d5d6
+    span:
+    - body
+    - 6084
+    - 6838
+  label: 視正反斜症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d5d7
+    span:
+    - body
+    - 6838
+    - 6997
+  label: 視定反動症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d5d8
+    span:
+    - body
+    - 6997
+    - 7217
+  label: 視物顛倒症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d5d9
+    span:
+    - body
+    - 7217
+    - 7643
+  label: 視一為二症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d5d10
+    span:
+    - body
+    - 7643
+    - 7966
+  label: 視赤如白症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2d6
+    span:
+    - body
+    - 7966
+    - 18872
+  label: 內障
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d4
+    span:
+    - body
+    - 8424
+    - 10015
+  label: 瞳神散大症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d5
+    span:
+    - body
+    - 10015
+    - 10336
+  label: 瞳神縮小症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d6
+    span:
+    - body
+    - 10336
+    - 11139
+  label: 能遠怯近症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d7
+    span:
+    - body
+    - 11139
+    - 11720
+  label: 能近怯遠症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d8
+    span:
+    - body
+    - 11720
+    - 12492
+  label: 神水將枯症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d9
+    span:
+    - body
+    - 12492
+    - 12739
+  label: 聚開障症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d10
+    span:
+    - body
+    - 12739
+    - 13017
+  label: 棗花障症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d11
+    span:
+    - body
+    - 13017
+    - 13316
+  label: 圓翳障症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d12
+    span:
+    - body
+    - 13316
+    - 13550
+  label: 水晶障翳症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d13
+    span:
+    - body
+    - 13550
+    - 13820
+  label: 劍脊翳症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d14
+    span:
+    - body
+    - 13820
+    - 13964
+  label: 魚鱗障症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d15
+    span:
+    - body
+    - 13964
+    - 15046
+  label: 暴盲症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d16
+    span:
+    - body
+    - 15046
+    - 15822
+  label: 青盲症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d17
+    span:
+    - body
+    - 15822
+    - 16834
+  label: 高風障症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d18
+    span:
+    - body
+    - 16834
+    - 17285
+  label: 青風障症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d19
+    span:
+    - body
+    - 17285
+    - 17649
+  label: 綠風障症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d20
+    span:
+    - body
+    - 17649
+    - 17849
+  label: 烏風障症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d21
+    span:
+    - body
+    - 17849
+    - 18159
+  label: 偃月障症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d22
+    span:
+    - body
+    - 18159
+    - 18436
+  label: 如銀障症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d23
+    span:
+    - body
+    - 18436
+    - 18688
+  label: 瞳神欹側症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d6d24
+    span:
+    - body
+    - 18688
+    - 18872
+  label: 瞳神反背症
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2d7
+    span:
+    - body
+    - 18872
+    - 19031
+  label: 內障根源歌
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2d8
+    span:
+    - body
+    - 19031
+    - 19275
+  label: 針內障眼法歌
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2d9
+    span:
+    - body
+    - 19275
+    - 19879
+  label: 針內障後法歌
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d9d10
+    span:
+    - body
+    - 19601
+    - 19879
+  label: 附還睛丸
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2d10
+    span:
+    - body
+    - 19879
+    - 21163
+  label: 金針辨義
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d10d4
+    span:
+    - body
+    - 19935
+    - 20157
+  label: 煮針法
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d10d5
+    span:
+    - body
+    - 20157
+    - 20325
+  label: 用水法
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d10d6
+    span:
+    - body
+    - 20325
+    - 20553
+  label: 撥內障手法
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2.d10d7
+    span:
+    - body
+    - 20553
+    - 21163
+  label: 封眼法
+  type: section
+  level: 4
+- ref:
+    seq: 7
+    marker_id: KR3em010_jc_005-d8.d2d11
+    span:
+    - body
+    - 21163
+    - 21895
+  label: 開內障圖
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.h1s1
+    span:
+    - body
+    - 0
+    - 22217
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9d2
+    span:
+    - body
+    - 2
+    - 22217
+  label: 運氣原證
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2d4
+    span:
+    - body
+    - 41
+    - 1718
+  label: 目淚
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d4d4
+    span:
+    - body
+    - 409
+    - 819
+  label: 迎風冷淚症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d4d5
+    span:
+    - body
+    - 819
+    - 1099
+  label: 迎風熱淚症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d4d6
+    span:
+    - body
+    - 1099
+    - 1400
+  label: 無時冷淚症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d4d7
+    span:
+    - body
+    - 1400
+    - 1718
+  label: 無時熱淚症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2d5
+    span:
+    - body
+    - 1718
+    - 3286
+  label: 風沿
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d5d4
+    span:
+    - body
+    - 1884
+    - 2603
+  label: 眥帷赤爛症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d5d5
+    span:
+    - body
+    - 2603
+    - 3286
+  label: 迎風赤爛症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2d6
+    span:
+    - body
+    - 3286
+    - 9598
+  label: 諸因
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d6d4
+    span:
+    - body
+    - 3407
+    - 5172
+  label: 因風症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d6d5
+    span:
+    - body
+    - 5172
+    - 5607
+  label: 因毒症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d6d6
+    span:
+    - body
+    - 5607
+    - 6929
+  label: 因他症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d6d7
+    span:
+    - body
+    - 6929
+    - 7493
+  label: 物損真睛症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d6d8
+    span:
+    - body
+    - 7493
+    - 7687
+  label: 眯目飛揚症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d6d9
+    span:
+    - body
+    - 7687
+    - 8030
+  label: 飛絲入目症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d6d10
+    span:
+    - body
+    - 8030
+    - 9598
+  label: 時復症
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2d7
+    span:
+    - body
+    - 9598
+    - 22217
+  label: 眼科針灸要穴圖像
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d7d180
+    span:
+    - body
+    - 13210
+    - 17123
+  label: 附前賢治目醫案補遺諸方
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d7d181
+    span:
+    - body
+    - 17123
+    - 17327
+  label: 點眼藥法
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d7d182
+    span:
+    - body
+    - 17327
+    - 21051
+  label: 秘製點眼丹藥諸方
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d7d183
+    span:
+    - body
+    - 21051
+    - 21275
+  label: 敷眼諸藥方
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d7d184
+    span:
+    - body
+    - 21275
+    - 21572
+  label: 洗眼諸藥方
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d7d185
+    span:
+    - body
+    - 21572
+    - 21927
+  label: 治眼吹藥諸方
+  type: section
+  level: 4
+- ref:
+    seq: 8
+    marker_id: KR3em010_jc_006-d9.d2.d7d186
+    span:
+    - body
+    - 21927
+    - 22217
+  label: 止痛藥方
+  type: section
+  level: 4
+hash: sha256:b3ac2ab80bd469f3aa05128d1ae8a6fd1d282387fe491f5edcfcb8c8442625fe
